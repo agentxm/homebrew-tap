@@ -4,13 +4,13 @@
 class Axm < Formula
   desc "Open extension manager for AI coding agents"
   homepage "https://axm.sh"
-  version "0.53.1"
+  version "0.53.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://releases.axm.sh/cli-v0.53.1/axm-darwin-arm64"
-      sha256 "7a9df9020ac4f84f729cb47a4acb8e7c0f26037c4be64eb6e6387e948ed9d11f"
+      url "https://releases.axm.sh/cli-v0.53.2/axm-darwin-arm64"
+      sha256 "bcce6ac8aae8efdb10cfbf17a603b038d76b264e1b5eeca674b8c18aa31ad5d3"
 
       def install
         bin.install "axm-darwin-arm64" => "axm"
@@ -18,8 +18,8 @@ class Axm < Formula
     end
 
     on_intel do
-      url "https://releases.axm.sh/cli-v0.53.1/axm-darwin-x64"
-      sha256 "3444a920a0b6a1f1476afc3c3301703d68f29603279cce03b5d9a100550bf392"
+      url "https://releases.axm.sh/cli-v0.53.2/axm-darwin-x64"
+      sha256 "b4d0bd64ae9e544570aa5416a0ae7b04bf3f7b92aca530f78d81711afe5429f3"
 
       def install
         bin.install "axm-darwin-x64" => "axm"
@@ -29,8 +29,8 @@ class Axm < Formula
 
   on_linux do
     on_arm do
-      url "https://releases.axm.sh/cli-v0.53.1/axm-linux-arm64"
-      sha256 "86b70941920c5f724514c1a875e608afcd1fced207a144f47e1c5df1ac1fecb0"
+      url "https://releases.axm.sh/cli-v0.53.2/axm-linux-arm64"
+      sha256 "167992d9c59ae4fd940fcca690f80adb67487044fa58389762e2aa4634eea8fa"
 
       def install
         bin.install "axm-linux-arm64" => "axm"
@@ -38,8 +38,8 @@ class Axm < Formula
     end
 
     on_intel do
-      url "https://releases.axm.sh/cli-v0.53.1/axm-linux-x64"
-      sha256 "2faab39e342c22504d3daf5c4f4947ed6c79fc8295f4a64154435751d4031e20"
+      url "https://releases.axm.sh/cli-v0.53.2/axm-linux-x64"
+      sha256 "2383fa289420b945b5ddd112080a766dee649f897d72157061fa2c15fe60d554"
 
       def install
         bin.install "axm-linux-x64" => "axm"
